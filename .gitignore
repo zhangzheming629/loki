@@ -25,7 +25,6 @@ cmd/querytee/querytee
 /loki-canary
 dlv
 rootfs/
-dist
 coverage.txt
 test_results.txt
 .DS_Store
