@@ -19,7 +19,7 @@ func TestVersionHandler(t *testing.T) {
 	build.BuildUser = "Turing"
 	build.GoVersion = "42"
 
-	req := httptest.NewRequest("GET", "http://test.com/config?mode=diff", nil)
+	req := httptest.NewRequest("GET", "http://test.com/loki/api/v1/status/buildinfo", nil)
 	w := httptest.NewRecorder()
 
 	h := versionHandler()

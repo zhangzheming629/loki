@@ -63,7 +63,6 @@ Grafana runs on port `3000`, and there are Loki & Prometheus datasources enabled
 ## Endpoints
 
 - [`/ring`](http://localhost:8080/ring) - view all components registered in the hash ring
-- [`/config`](http://localhost:8080/config) - view the configuration used by Loki
 - [`/memberlist`](http://localhost:8080/memberlist) - view all components in the memberlist cluster
 - [all other Loki API endpoints](https://grafana.com/docs/loki/latest/api/)
 

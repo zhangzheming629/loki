@@ -102,6 +102,6 @@ func main() {
 
 	level.Info(util_log.Logger).Log("msg", "Starting Loki", "version", version.Info())
 
-	err = t.Run(loki.RunOpts{})
+	err = t.Run()
 	util_log.CheckFatal("running loki", err, util_log.Logger)
 }

@@ -20,7 +20,6 @@ These endpoints are exposed by all components:
 
 - [`GET /ready`](#identify-ready-loki-instance)
 - [`GET /metrics`](#return-exposed-prometheus-metrics)
-- [`GET /config`](#list-current-configuration)
 - [`GET /services`](#list-running-services)
 - [`GET /loki/api/v1/status/buildinfo`](#list-build-information)
 
@@ -665,18 +664,6 @@ GET /metrics
 for a list of exported metrics.
 
 In microservices mode, the `/metrics` endpoint is exposed by all components.
-
-## List current configuration
-
-```
-GET /config
-```
-
-`/config` exposes the current configuration. The optional `mode` query parameter can be used to
-modify the output. If it has the value `diff` only the differences between the default configuration
-and the current are returned. A value of `defaults` returns the default configuration.
-
-In microservices mode, the `/config` endpoint is exposed by all components.
 
 ## List running services
 
